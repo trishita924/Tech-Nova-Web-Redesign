@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TECHNOVA 2026 - College Tech Fest</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #ffffff;
+      color: #222222;
+      line-height: 1.5;
+    }
+
+    .container {
+      max-width: 800px;
+      margin: 0 auto;
+      border: 1px solid #cccccc;
+      padding: 20px;
+    }
+
+    header {
+      border-bottom: 1px solid #cccccc;
+      padding-bottom: 10px;
+      margin-bottom: 20px;
+    }
+
+    h1 {
+      margin: 0 0 5px 0;
+      font-size: 28px;
+    }
+
+    h2 {
+      font-size: 20px;
+      margin-top: 20px;
+      margin-bottom: 10px;
+      border-bottom: 1px solid #eeeeee;
+      padding-bottom: 4px;
+    }
+
+    .activity {
+      border: 1px solid #dddddd;
+      padding: 12px;
+      margin-bottom: 12px;
+      background-color: #f9f9f9;
+    }
+
+    .activity h3 {
+      margin: 0 0 6px 0;
+      font-size: 16px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 18px;
+      background-color: #0056b3;
+      color: #ffffff;
+      border: none;
+      font-size: 15px;
+      cursor: pointer;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background-color: #004085;
+    }
+
+    #reg-message {
+      margin-top: 10px;
+      color: #006400;
+      font-weight: bold;
+    }
+
+    footer {
+      margin-top: 25px;
+      padding-top: 12px;
+      border-top: 1px solid #cccccc;
+      font-size: 14px;
+      color: #555555;
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>TECHNOVA 2026</h1>
+      <p>Annual Inter-College Technology and Cultural Fest</p>
+    </header>
+
+    <section>
+      <h2>About the Fest</h2>
+      <p>
+        Welcome to TECHNOVA 2026, our annual college fest bringing together students,
+        innovators, and creators for a day of technology, teamwork, and entertainment.
+        Participants from across departments and nearby colleges are invited to compete,
+        learn, and celebrate campus talent.
+      </p>
+    </section>
+
+    <section>
+      <h2>Event Details</h2>
+      <ul>
+        <li><strong>Date:</strong> March 20, 2026</li>
+        <li><strong>Time:</strong> 9:30 AM – 8:30 PM</li>
+        <li><strong>Venue:</strong> Main Auditorium &amp; Central Lawn, Campus Block A</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>Activities</h2>
+
+      <div class="activity">
+        <h3>1. Robotics</h3>
+        <p>
+          Build and navigate autonomous or remote-controlled robots through an obstacle
+          arena. Teams of 2–4 students can participate.
+        </p>
+      </div>
+
+      <div class="activity">
+        <h3>2. Hackathon</h3>
+        <p>
+          A 6-hour coding and problem-solving sprint where teams build working software
+          prototypes around real-world campus challenges.
+        </p>
+      </div>
+
+      <div class="activity">
+        <h3>3. Music Night</h3>
+        <p>
+          An evening live concert featuring student bands, solo vocalists, and a DJ set
+          to close out the fest.
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <h2>Registration</h2>
+      <p>Click below to register your interest for TECHNOVA 2026.</p>
+      <button type="button" class="btn" onclick="handleRegister()">Register Now</button>
+      <p id="reg-message"></p>
+    </section>
+
+    <footer>
+      <h2>Contact Information</h2>
+      <p>Email: technova2026@college.edu</p>
+      <p>Phone: +91 98765 43210</p>
+      <p>Student Coordinator Office: Room 104, Engineering Block</p>
+    </footer>
+  </div>
+
+  <script>
+    function handleRegister() {
+      var msg = document.getElementById('reg-message');
+      msg.textContent = 'Thank you for clicking Register Now! Registration desk opens at 9:00 AM on March 20, 2026.';
+    }
+  </script>
+</body>
+</html>
